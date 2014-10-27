@@ -1,5 +1,5 @@
 0. [Prologue](https://github.com/AlexandreArpin/unfinished-asteroids-libgdx/wiki/)
-1. [Chapter 1 - Deploy](https://github.com/AlexandreArpin/unfinished-asteroids-libgdx/wiki/Chapter-1,-Deploy)
+1. [Chapter 1 - Setting up](https://github.com/AlexandreArpin/unfinished-asteroids-libgdx/wiki/Chapter-1,-Setting-up)
 2. [Chapter 2 - Scaling](https://github.com/AlexandreArpin/unfinished-asteroids-libgdx/wiki/Chapter-2,-Scaling)
 3. [Chapter 3 - Movement error](https://github.com/AlexandreArpin/unfinished-asteroids-libgdx/wiki/Chapter-3,-Movement-error)
 4. [Chapter 4 - Mike](https://github.com/AlexandreArpin/unfinished-asteroids-libgdx/wiki/Chapter-4,-Mike)
