@@ -4,7 +4,7 @@ You can turn left and right - using arrows - however pressing right will cause t
 
 :email: 
 
-> I am pretty sure it is some dumb typo. Check the Player class in `core/.../entities/Player.js` and look for keyboard bindings. In case you're not sure what's going on - [here is the documentation on Keyboard event handling](https://github.com/libgdx/libgdx/wiki/Event-handling#inputadapter)
+> I am pretty sure it is some dumb typo. Check the Player class in `core/.../entities/Player.java` and look for keyboard bindings. In case you're not sure what's going on - [here is the documentation on Keyboard event handling](https://github.com/libgdx/libgdx/wiki/Event-handling#inputadapter)
 
 Well, I count on you.
 
